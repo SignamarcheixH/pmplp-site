@@ -1,0 +1,45 @@
+/* LA LIVREE DU JEU, SUR LE WEB. Encre et jaune de GameStyle : la page qu'on
+   atteint depuis la fiche App Store doit ressembler a ce qu'on y telecharge.
+   PAS DE THEME CLAIR : le jeu n'en a pas, la page non plus. On peint donc le
+   fond explicitement, pour ne pas heriter de celui du navigateur. */
+:root {
+  --encre: #151024;
+  --encre-haute: #1e1736;
+  --zap: #ffd400;
+  --texte: #e8e4f2;
+  --discret: #9a93b5;
+  --trait: #2e2749;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--encre);
+  color: var(--texte);
+  font: 400 17px/1.65 ui-sans-serif, system-ui, -apple-system, "Segoe UI",
+        Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+.page { max-width: 42rem; margin: 0 auto; padding: 3.5rem 1.5rem 5rem; }
+header { border-bottom: 1px solid var(--trait); padding-bottom: 1.75rem;
+         margin-bottom: 2.5rem; }
+.marque { display: inline-block; font-weight: 800; letter-spacing: .14em;
+          text-transform: uppercase; font-size: .8rem; color: var(--encre);
+          background: var(--zap); padding: .35rem .7rem; border-radius: .3rem; }
+h1 { font-size: clamp(1.75rem, 5vw, 2.4rem); line-height: 1.15; margin: 1.25rem 0 .5rem;
+     text-wrap: balance; }
+h2 { font-size: 1.2rem; margin: 2.75rem 0 .6rem; color: var(--zap); text-wrap: balance; }
+p, li { color: var(--texte); }
+ul { padding-left: 1.2rem; }
+li { margin: .4rem 0; }
+.date { color: var(--discret); font-size: .92rem; margin: 0; }
+a { color: var(--zap); text-underline-offset: .18em; }
+a:focus-visible { outline: 2px solid var(--zap); outline-offset: 3px; border-radius: .2rem; }
+.encadre { background: var(--encre-haute); border: 1px solid var(--trait);
+           border-radius: .6rem; padding: 1.1rem 1.3rem; margin: 1.5rem 0; }
+.encadre p:first-child { margin-top: 0; }
+.encadre p:last-child { margin-bottom: 0; }
+footer { margin-top: 4rem; padding-top: 1.75rem; border-top: 1px solid var(--trait);
+         color: var(--discret); font-size: .92rem; }
+footer a { color: var(--discret); }
+.langue { float: right; font-size: .92rem; }
+@media (max-width: 30rem) { .langue { float: none; display: block; margin-top: .75rem; } }
